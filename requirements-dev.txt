@@ -22,5 +22,5 @@ matplotlib>=3.5.0  # For visualizations
 
 # Documentation
 mkdocs>=1.4.0
-mkdocs-material>=9.0.0
+mkdocs-material>=9.7.6
 mkdocstrings[python]>=0.20.0
